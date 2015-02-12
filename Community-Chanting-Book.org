@@ -1,0 +1,115 @@
+
+* Principles
+** chanting book for dummies
+- easy content navigation
+- physical space for thumbs when holding up
+- accessibility for bad vision and bad lighting
+- not much experience in the technique of chanting
+** TODO part divisions
+- ? tracing line art of Buddhas, motifs, icons from monasteries
+** TODO cantillation
+- [ ] heavier, not swallows, not dumplings
+- [ ] use different geometry to not look like Gentium
+- perception of width may be influenced by what character the mark is combined with, such as i+low
+- Book refs at https://en.wikipedia.org/wiki/Cantillation_marks
+** TODO line-height
+- increased line-height is OK
+- help reading-comprehension with running the Pali and English text parallel as much as possible
+- ? cheatsheet help to make sense of Pali: common words?
+** art references
+
+Community book: reference the artworks created at monasteries
+
+Possibly avoid the over-abused scenes and objects. There /exists/ other stuffs than lotus, bodhi leaf, wheel, stupa.
+
+- calendar photos, nine monasteries, eight monasteries
+   
+- ABM: empty statue
+- CBM: kutis
+- HBM: Dh Hall mural, KH shrine, guardian lions
+- NZ: Buddha with halo
+
+*** DONE send images to Nicholas for possible artwork
+    CLOSED: [2015-02-07 Sat 19:06] SCHEDULED: <2015-02-06 Fri>
+** TODO page layout
+- [ ] stronger header and page number, must stand out
+- ? Ubuntu, with line, drop-cap and lowercase
+- ? capitals with custom shaded strokes?
+- page num align with first header, gray bg, stronger at the edge, golden ratio
+* Art
+** inspiration
+
+- [[https://www.youtube.com/watch?v=v1rZsYp-KwM][Batarde]] and [[https://www.youtube.com/watch?v=-4uTaC-Mj4M][italic hand]] strokes
+- [[http://www.bl.uk/catalogues/illuminatedmanuscripts/record.asp?MSID=7321&CollID=8&NStart=5431][Rule of St Benedict]]
+- [[http://sammlungen.ub.uni-frankfurt.de/msma/content/pageview/4475794][margin decorations]]
+- [[http://www.e-codices.unifr.ch/en/csg/0360/10+11/0][chanting book]] with cantillation marks
+
+[[https://www.youtube.com/watch?v=vK1tlLOavvM][Design like you give a damn]].
+
+* Typographic contexts
+** Page arrangements
+*** Alternating lines of Pali and English
+- morning chanting
+- evening chanting
+- some reflections
+*** Parallel pages of Pali and English
+- most reflections
+- suttas
+** Text types
+*** Verses of short lines 
+*** Verses of long lines
+*** Consecutive sentences
+*** Prose text
+** Chanting elements
+*** Leader announces the chant
+*** Leader starts the first line
+*** Solo introduction
+*** Mid-chant instruction
+*** Variation of male, female, single, plural, etc.
+*** Source reference (X Sutta)
+* Gentium Incantation
+** Tasks
+- [ ] test kerning with swapping screenshots
+* Corrections
+- [ ] ? involve others in editing
+** TODO email Aj Gavesako
+   SCHEDULED: <2015-02-06 Fri>
+* Notes
+
+- para on philosophy
+- short pentagon, ref Bringhurst
+- text block as PHI, golden ratio
+
+- TOC design
+  - index of first lines at the beginning for easier lookup
+    
+- line width
+  - This is long-line poetry. Line width adjusted to ~70 chars.
+  - "Celestial beings, guardian spirits of the Earth, and the Lord of Death,"
+- line spacing
+  - English of "Sharing and Aspiration" should fit on one page with default settings without adjustments.
+    
+Chanting guide, pronounciation
+
+History of chants, sutta ref, composer of Pali, translator
+    
+Broken lines should be indented like a verse: "... my time?"
+
+keyboard typing advice in Gentium readme
+
+see Doulos SIL
+
+you don't gain lines with longer line width, because the lines are
+stanzas, break in two and stay in two, except you'll have more on the
+second line this way.
+
+- ? decorative hand design for the frequent [ ( Handa mayam...
+  - angle brackets? < >
+
+- Are the [Dasa ime bhikkhave] leader marks used when chanting?
+  Weren't they dropped from practice?
+
+- PDF export:
+  - missing hyperlinks (TOC, etc)
+  - missing bookmarks for sidebar
+
